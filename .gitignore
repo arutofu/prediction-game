@@ -1,0 +1,88 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Root env/config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Backend local artifacts
+backend/.venv/
+backend/venv/
+backend/.pytest_cache/
+backend/logs/
+backend/tmp/
+backend/uploads/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/media-cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/.turbo/
+frontend/*.tsbuildinfo
+
+# Runtime logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build/cache
+.cache/
+dist/
+build/
+.tmp/
+tmp/
+
+# Cursor / local agent artifacts
+.cursor/
+!.cursor/rules/
+!.cursor/rules/**
+
+# GitHub
+.github/*.local
+.github/**/*.local
+.github/**/*.tmp
+.github/**/*.bak
+.gh/
+
+# Large experiment / dataset binaries (avoid accidental pushes to GitHub)
+local_files/
+local_video/
+for_tests/**/*.mp4
+for_tests/**/*.webm
+for_tests/**/*.mkv
+for_tests/**/*.mov
+
+# ffmpeg/ffprobe binaries exceed GitHub's 100MB limit — install system-wide or copy locally (see backend/tools/ffmpeg/README.md)
+backend/tools/ffmpeg/bin/
+
+# Cursor MCP / IDE project copies (if present under repo root)
+mcps/

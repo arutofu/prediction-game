@@ -1,0 +1,255 @@
+{
+  "video": "local_video\\video_dota2.mp4",
+  "learning_readme": "E:\\Work\\Test\\ai-game\\learning\\README.md",
+  "dt": 0.5,
+  "tol_sec": 1.0,
+  "t_end": 111.0,
+  "expected_events": [
+    {
+      "t_sec": 10.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 20.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 20.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 30.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 40.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 40.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 70.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 70.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 90.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 100.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 100.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 110.0,
+      "side": "left"
+    }
+  ],
+  "detected_events": [
+    {
+      "t_sec": 0.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 13.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 27.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 29.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 62.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 64.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 73.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 75.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 85.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 90.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 92.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 94.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 96.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 97.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 100.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 104.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 108.5,
+      "side": "left"
+    }
+  ],
+  "matches": [
+    {
+      "side": "right",
+      "expected_t": 100.0,
+      "detected_t": 100.5,
+      "abs_error_sec": 0.5
+    }
+  ],
+  "misses": [
+    {
+      "t_sec": 10.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 20.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 20.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 30.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 40.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 40.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 70.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 70.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 90.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 100.0,
+      "side": "left"
+    },
+    {
+      "t_sec": 110.0,
+      "side": "left"
+    }
+  ],
+  "extras": [
+    {
+      "t_sec": 0.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 13.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 27.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 29.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 62.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 64.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 73.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 75.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 85.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 90.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 92.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 94.5,
+      "side": "right"
+    },
+    {
+      "t_sec": 96.0,
+      "side": "right"
+    },
+    {
+      "t_sec": 97.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 104.5,
+      "side": "left"
+    },
+    {
+      "t_sec": 108.5,
+      "side": "left"
+    }
+  ],
+  "metrics": {
+    "tp": 1,
+    "fn": 11,
+    "fp": 16,
+    "precision": 0.0588,
+    "recall": 0.0833,
+    "f1": 0.069
+  }
+}
