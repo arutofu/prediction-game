@@ -456,7 +456,7 @@ export default function Home() {
       } catch (err) {
         if (err instanceof DOMException && err.name === "AbortError") return;
         markBackendFail(
-          `Нет связи с API (сейчас: ${API_BASE}). Проверьте в браузере ${HEALTH_URL} — должно быть {"status":"ok"}. Адрес задаётся в src/app/page.tsx (константа API_BASE).`
+          `Нет связи с API (сейчас: ${API_BASE}). Проверьте в браузере ${HEALTH_URL} — должно быть {"status":"ok"}. Адрес задается в src/app/page.tsx (константа API_BASE).`
         );
       }
     },
@@ -790,7 +790,7 @@ export default function Home() {
         setInitialPlayback(null);
       }
     } catch {
-      // молча: лобби может ещё не успеть засинхронизировать позицию
+      // молча: лобби может еще не успеть засинхронизировать позицию
     }
   };
 
@@ -1361,8 +1361,8 @@ export default function Home() {
     return (
       <main className="min-h-screen bg-slate-950 text-slate-100 p-8 md:p-12">
         <section className="mx-auto max-w-md rounded-xl bg-slate-900 p-6 border border-slate-800">
-          <h1 className="text-2xl font-semibold mb-2">AI Prediction Game</h1>
-          <p className="text-sm text-slate-300 mb-4">Локальная игра: войдите, чтобы попасть в общее лобби.</p>
+          <h1 className="text-2xl font-semibold mb-2">Prediction Game</h1>
+          <p className="text-sm text-slate-300 mb-4"></p>
           <form onSubmit={authSubmit} className="space-y-3">
             <input
               className="w-full rounded bg-slate-800 border border-slate-700 px-3 py-2"
@@ -1400,7 +1400,7 @@ export default function Home() {
       <main className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-6">
         <section className="mx-auto max-w-5xl space-y-4">
           <div className="flex items-center justify-between">
-            <h1 className="text-2xl font-semibold">Лобби</h1>
+            <h1 className="text-2xl font-semibold">Список лобби</h1>
             <button onClick={logout} className="rounded bg-slate-700 px-3 py-1 text-sm hover:bg-slate-600">
               Выйти
             </button>
@@ -1474,7 +1474,7 @@ export default function Home() {
                 </select>
               </div>
               <div>
-                <p className="mb-1 flex h-5 items-center text-xs text-slate-300">Создать лобби</p>
+                <p className="mb-1 flex h-5 items-center text-xs text-slate-300"></p>
                 <button
                   className="h-10 w-full box-border rounded bg-blue-600 px-3 py-2 text-sm hover:bg-blue-500"
                   onClick={() => token && void createLobbyAction(token)}
@@ -1615,7 +1615,7 @@ export default function Home() {
                 <code className="text-slate-200">http://127.0.0.1:8088/media/video_dota2.mp4</code>. Кадры для ИИ
                 снимаются с той же отметки времени, что и плеер (YouTube — API; Rutube — postMessage; локальный —{" "}
                 <code className="text-slate-200">currentTime</code> HTML5 video). Валидная ссылка отправляется на сервер
-                автоматически. Детекция идёт только во время воспроизведения.
+                автоматически. Детекция идет только во время воспроизведения.
               </p>
               <div className="flex gap-2">
                 <input
@@ -1877,7 +1877,7 @@ export default function Home() {
                     <p className="mb-1 text-slate-200 font-medium">Маркеры на таймлайне</p>
                     <ul className="space-y-1">
                       <li className="flex items-center gap-2">
-                        <span className="text-emerald-300">Зелёный - попадание</span>
+                        <span className="text-emerald-300">Зеленый - попадание</span>
                         <span className="inline-block h-4 w-0.5 bg-emerald-400" aria-hidden />
                       </li>
                       <li className="flex items-center gap-2">
@@ -1898,7 +1898,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <h2 className="text-lg font-medium mb-2">Лог действий</h2>
-              <p className="text-xs text-slate-500 mb-1">Ваши нажатия, ответ сервера на Simulate и начисления.</p>
+              <p className="text-xs text-slate-500 mb-1">Ваши нажатия и начисления.</p>
               <ul className="space-y-1 text-sm text-slate-300 max-h-48 overflow-y-auto pr-1">
                 {events.map((item, idx) => (
                   <li key={`${item}-${idx}`}>{item}</li>
@@ -1906,14 +1906,14 @@ export default function Home() {
               </ul>
             </div>
             <div>
-              <h2 className="text-lg font-medium mb-2">Лог видеопотока</h2>
+              <h2 className="text-lg font-medium mb-2">Лог сервера</h2>
               <p className="text-xs text-slate-500 mb-1">
-                Журнал с сервера (обновляется ~каждые 2.5 с): запуск пайплайна, определение дисциплины, события потока и
-                ошибки Ollama. Не теряется при обновлении страницы, пока живёт процесс бэкенда.
+                Запуск пайплайна, определение дисциплины, события потока и
+                ошибки. Не теряется при обновлении страницы, пока живет процесс бэкенда.
               </p>
               <ul className="space-y-1 text-sm text-slate-300 max-h-48 overflow-y-auto pr-1">
                 {streamLogRows.length === 0 ? (
-                  <li className="text-slate-500">Пока пусто — установите видео или проверьте, что бэкенд и Ollama доступны.</li>
+                  <li className="text-slate-500">Пока пусто.</li>
                 ) : (
                   streamLogRows.map((row) => (
                     <li key={row.seq}>
@@ -2071,13 +2071,13 @@ export default function Home() {
 function disputeStatusLabel(status: string | undefined): string {
   switch (status) {
     case "confirmed":
-      return "Оспорено — спор подтверждён";
+      return "Оспорено — спор подтвержден";
     case "rejected":
-      return "Оспорено — спор отклонён";
+      return "Оспорено — спор отклонен";
     case "open":
       return "Оспорено — спор открыт";
     case "voting":
-      return "Оспорено — идёт голосование";
+      return "Оспорено — идет голосование";
     default:
       return "Оспорено";
   }

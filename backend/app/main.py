@@ -241,7 +241,7 @@ async def _broadcast_lobby_member_ws(lobby_id: str) -> None:
         db.close()
 
 
-app = FastAPI(title="AI Prediction Game API")
+app = FastAPI(title="Prediction Game API")
 
 install_process_cleanup()
 

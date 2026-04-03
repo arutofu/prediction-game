@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AI Prediction Game",
+  title: "Prediction Game",
   description: "Local AI-first prediction game prototype",
 };
 
